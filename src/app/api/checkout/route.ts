@@ -18,9 +18,10 @@ function shippingOption(amountCents: number): Stripe.Checkout.SessionCreateParam
       type: "fixed_amount",
       fixed_amount: { amount: amountCents, currency: "usd" },
       display_name: amountCents === 0 ? "Free Shipping" : "Standard Shipping",
+      // Matches the site: 5-10 business days total (2-5 production + 3-5 shipping)
       delivery_estimate: {
-        minimum: { unit: "business_day", value: 3 },
-        maximum: { unit: "business_day", value: 7 },
+        minimum: { unit: "business_day", value: 5 },
+        maximum: { unit: "business_day", value: 10 },
       },
     },
   };
