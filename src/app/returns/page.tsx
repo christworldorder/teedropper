@@ -4,7 +4,7 @@ export default function Returns() {
   return (
     <div className="max-w-3xl mx-auto px-4 py-16">
       <h1 className="text-4xl font-black uppercase tracking-tight mb-2">Our Guarantee</h1>
-      <p className="text-gray-500 text-sm mb-10">Last updated: August 2026</p>
+      <p className="text-gray-500 text-sm mb-10">Last updated: November 2026</p>
 
       <div className="space-y-8 text-gray-300 leading-relaxed">
         <section>
@@ -20,7 +20,7 @@ export default function Returns() {
 
         <section>
           <h2 className="text-xl font-black uppercase tracking-tight text-yellow-400 mb-3">Wrong Size</h2>
-          <p>We will reprint in your size at our cost, and you keep the original. No return shipping needed. Email us within 14 days of delivery with your order number and the size you need and we will send you a payment link. Check the measurements on each product page before ordering and you probably won&apos;t need this.</p>
+          <p>Printing is on demand, so a wrong size is not something we can resell. We will reprint your design in the right size for exactly what it costs us to make and ship it, with no markup, and you keep the original. No return shipping needed. Email us within 14 days of delivery with your order number and the size you need and we will send you a payment link for that at-cost price. Check the measurements on each product page before ordering and you probably won&apos;t need this.</p>
         </section>
 
         <section>
