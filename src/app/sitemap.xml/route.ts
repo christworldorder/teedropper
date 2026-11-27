@@ -17,6 +17,9 @@ const STATIC_PAGES = [
   { url: "/privacy-policy", priority: "0.3", changefreq: "monthly" },
   { url: "/terms", priority: "0.3", changefreq: "monthly" },
   { url: "/returns", priority: "0.3", changefreq: "monthly" },
+  { url: "/shipping", priority: "0.3", changefreq: "monthly" },
+  { url: "/contact", priority: "0.4", changefreq: "monthly" },
+  { url: "/about", priority: "0.4", changefreq: "monthly" },
 ];
 
 export async function GET() {

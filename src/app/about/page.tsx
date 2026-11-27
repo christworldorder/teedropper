@@ -27,7 +27,7 @@ export default function AboutPage() {
         </p>
 
         <p>
-          Every order is printed on demand and typically arrives within 5–10 days. Every order is backed by our satisfaction guarantee — if something arrives defective or wrong, we make it right.
+          TeeDropper is an independent brand based in Lubbock, Texas, owned and operated by Richard Leone. Every order is printed on demand by our production partner Printful and typically arrives within 5-10 business days. Every order is backed by our guarantee: if something arrives defective or wrong, we make it right.
         </p>
       </div>
 

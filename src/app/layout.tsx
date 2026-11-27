@@ -70,11 +70,14 @@ export default function RootLayout({
             <div className="max-w-6xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-white/60">
               <div className="flex flex-col items-center sm:items-start gap-1">
                 <span>© {new Date().getFullYear()} TeeDropper. All rights reserved.</span>
+                <span>TeeDropper · Lubbock, Texas, USA</span>
                 <a href="mailto:teedropper@proton.me" className="hover:text-white transition-colors">teedropper@proton.me</a>
               </div>
-              <div className="flex gap-6">
+              <div className="flex flex-wrap justify-center gap-x-6 gap-y-2">
                 <a href="/about" className="hover:text-white transition-colors">About</a>
+                <a href="/contact" className="hover:text-white transition-colors">Contact</a>
                 <a href="/support" className="hover:text-white transition-colors">Support</a>
+                <a href="/shipping" className="hover:text-white transition-colors">Shipping</a>
                 <a href="/privacy-policy" className="hover:text-white transition-colors">Privacy Policy</a>
                 <a href="/terms" className="hover:text-white transition-colors">Terms</a>
                 <a href="/returns" className="hover:text-white transition-colors">Returns</a>
